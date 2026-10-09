@@ -8,7 +8,7 @@ Level-1/test_one_task.py FFFFFFFFFFFFF                                   [ 48%]
 Level-2/test_two_task.py FFFFFFF                                         [ 74%]
 Level-3/test_three_task.py FFFFFFF                                       [100%]
 
-============================== 27 failed in 0.06s ==============================
+============================== 27 failed in 0.07s ==============================
 ************* Module task_one
 Level-1/task_one.py:10:0: C0116: Missing function or method docstring (missing-function-docstring)
 Level-1/task_one.py:15:0: C0116: Missing function or method docstring (missing-function-docstring)
@@ -22,9 +22,10 @@ Level-2/task_two.py:20:21: W0621: Redefining name 'basket' from outer scope (lin
 Level-2/task_two.py:20:21: W0613: Unused argument 'basket' (unused-argument)
 ************* Module task_three
 Level-3/task_three.py:6:0: C0116: Missing function or method docstring (missing-function-docstring)
-Level-3/task_three.py:6:21: W0621: Redefining name 'receipt_string' from outer scope (line 12) (redefined-outer-name)
-Level-3/task_three.py:6:21: W0613: Unused argument 'receipt_string' (unused-argument)
+Level-3/task_three.py:6:21: W0621: Redefining name 'receipt_string' from outer scope (line 32) (redefined-outer-name)
+Level-3/task_three.py:21:14: W1309: Using an f-string that does not have any interpolated variables (f-string-without-interpolation)
+Level-3/task_three.py:23:4: C0206: Consider iterating with .items() (consider-using-dict-items)
 
 ------------------------------------------------------------------
-Your code has been rated at 5.56/10 (previous run: 5.56/10, +0.00)
+Your code has been rated at 6.98/10 (previous run: 6.98/10, +0.00)
 
