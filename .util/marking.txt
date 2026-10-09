@@ -4,16 +4,14 @@ rootdir: /home/runner/work/Tech-Assessments-WEEK-1-Assessment-Fundamentals-Week-
 plugins: platformdirs-4.12.4
 collected 27 items
 
-Level-1/test_one_task.py FFFFFFFFFFFFF                                   [ 48%]
+Level-1/test_one_task.py .............                                   [ 48%]
 Level-2/test_two_task.py F....F.                                         [ 74%]
 Level-3/test_three_task.py FFFFFFF                                       [100%]
 
-========================= 22 failed, 5 passed in 0.10s =========================
+========================= 9 failed, 18 passed in 0.13s =========================
 ************* Module task_one
-Level-1/task_one.py:10:0: C0116: Missing function or method docstring (missing-function-docstring)
-Level-1/task_one.py:15:0: C0116: Missing function or method docstring (missing-function-docstring)
-Level-1/task_one.py:15:21: W0621: Redefining name 'basket' from outer scope (line 7) (redefined-outer-name)
-Level-1/task_one.py:15:21: W0613: Unused argument 'basket' (unused-argument)
+Level-1/task_one.py:16:21: W0621: Redefining name 'basket' from outer scope (line 7) (redefined-outer-name)
+Level-1/task_one.py:34:23: W1309: Using an f-string that does not have any interpolated variables (f-string-without-interpolation)
 ************* Module task_two
 Level-2/task_two.py:58:0: C0301: Line too long (113/100) (line-too-long)
 Level-2/task_two.py:28:16: W4701: Iterated list 'basket' is being modified inside for loop body, consider iterating through a copy of it instead. (modified-iterating-list)
@@ -29,5 +27,5 @@ Level-3/task_three.py:21:14: W1309: Using an f-string that does not have any int
 Level-3/task_three.py:23:4: C0206: Consider iterating with .items() (consider-using-dict-items)
 
 ------------------------------------------------------------------
-Your code has been rated at 7.92/10 (previous run: 7.92/10, +0.00)
+Your code has been rated at 8.51/10 (previous run: 8.51/10, +0.00)
 
