@@ -27,28 +27,14 @@ def generate_receipt(basket: list) -> str:
         total += item["price"]
     basket.append({"name": "Total", "price": total})
     for product in basket:
-        receipt += f"{product["name"]}"
-        if product["name"] == "Total":
-            receipt += f": £{product["price"]:.2f}\n"
-        elif product["price"] == 0:
+        receipt += f"{product['name']}"
+        if product['name'] == "Total":
+            receipt += f": £{product['price']:.2f}\n"
+        elif product['price'] == 0:
             receipt += f" - Free\n"
         else:
-            receipt += f" - £{product["price"]:.2f}\n"
+            receipt += f" - £{product['price']:.2f}\n"
     receipt = receipt[:-1]
     return receipt
 
 
-if __name__ == "__main__":
-    add_to_basket({
-        "name": "Bread",
-        "price": 1.80
-    })
-    add_to_basket({
-        "name": "Milk",
-        "price": 0.80
-    })
-    add_to_basket({
-        "name": "Butter",
-        "price": 1.20
-    })
-    print(generate_receipt(basket))
