@@ -1,15 +1,16 @@
 ============================= test session starts ==============================
-platform linux -- Python 3.12.15, pytest-9.1.1, pluggy-1.6.0
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
 rootdir: /home/runner/work/Tech-Assessments-WEEK-1-Assessment-Fundamentals-Week-1/Tech-Assessments-WEEK-1-Assessment-Fundamentals-Week-1
-plugins: platformdirs-4.12.4
+plugins: platformdirs-4.14.10
 collected 27 items
 
 Level-1/test_one_task.py .............                                   [ 48%]
 Level-2/test_two_task.py F....F.                                         [ 74%]
 Level-3/test_three_task.py FFFFFFF                                       [100%]
 
-========================= 9 failed, 18 passed in 0.13s =========================
+========================= 9 failed, 18 passed in 0.09s =========================
 ************* Module task_one
+Level-1/task_one.py:40:0: C0305: Trailing newlines (trailing-newlines)
 Level-1/task_one.py:16:21: W0621: Redefining name 'basket' from outer scope (line 7) (redefined-outer-name)
 Level-1/task_one.py:34:23: W1309: Using an f-string that does not have any interpolated variables (f-string-without-interpolation)
 ************* Module task_two
@@ -27,5 +28,5 @@ Level-3/task_three.py:21:14: W1309: Using an f-string that does not have any int
 Level-3/task_three.py:23:4: C0206: Consider iterating with .items() (consider-using-dict-items)
 
 ------------------------------------------------------------------
-Your code has been rated at 8.51/10 (previous run: 8.51/10, +0.00)
+Your code has been rated at 8.29/10 (previous run: 8.29/10, +0.00)
 
